@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Portfolio Cá Nhân</title>
+    <style>
+        /* Định dạng chung */
+        :root {
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --accent: #3b82f6; /* Màu xanh thương hiệu */
+            --gray: #64748b;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        /* Header & Profile Picture */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #f1f5f9;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 10px 0;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            color: var(--accent);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+
+        /* Các mục nội dung */
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #475569;
+        }
+
+        /* Kỹ năng & Định hướng */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.1rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 30px;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="https://files.catbox.moe/k3ll1l.jpg" alt="Avatar" class="avatar">
+        <h1>TRƯƠNG THIÊN TRƯỜNG</h1>
+        <div class="subtitle">Giới thiệu về bản thân em</div>
+    </header>
+
+    <section id="intro">
+        <h2>Giới thiệu bản thân</h2>
+        <p>Xin chào!Em tên là Trương Thiên Trường .Nay là học sinh lớp 12a3 trường Trung học phổ thông Nguyễn Trân .</p>
+        <p>Sở thích của bản thân em ngoài việc học là tham gia các hoạt động thể thao với bạn bè đặc biệt là môn bóng đá .Và trong năm nay chúng em đã có thể đạt được giải ba môn bóng đá .Em rất vui vì điều đó .</p>
+    </section>
+     <section id="body">
+        <h2>Điểm mạnh và điểm yếu  </h2>
+        <p>Điểm mạnh của bản thân em là có thể giao tiếp với mọi người và có khả năng tiếp thu kiến thức một cách tốt  .</p>
+        <p>Điểm yếu của bản thân em là còn ham chơi  và chưa quyết đoán trong một số việc còn chần chữ .</p>
+    </section>
+    <section id="orientation">
+        <h2>Định hướng tương lai</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Mục tiêu ngắn hạn</h3>
+                <p>Đạt thành tích cao trong kì thi cuối kì 1 sắp tới và trong cả học kì 2 .Giúp lớp đạt các thành tích cao trong các hoạt động của nhà trường .</p>
+            </div>
+            <div class="card">
+                <h3>Mục tiêu dài hạn</h3>
+                <p>Thi đỗ cuộc thi trung học phổ thông quốc gia và đỗ vào ngành mình yêu thích .</p>
+				</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Kết nối với tôi</h2>
+        <p>Tôi luôn sẵn sàng cho những cơ hội hợp tác mới hoặc đơn giản là một buổi cà phê trao đổi kiến thức.</p>
+		</section>
+</div>
+
+</body>
+</html>
